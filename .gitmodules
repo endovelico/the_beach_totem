@@ -1,0 +1,3 @@
+[submodule "the-beach-totem-blog/themes/hugo-narrow"]
+	path = the-beach-totem-blog/themes/hugo-narrow
+	url = https://github.com/tom2almighty/hugo-narrow.git

@@ -1,0 +1,4 @@
+theme = "hugo-narrow"
+baseURL = "https://example.com"   # change to your URL
+title = "The Beach Totem Blog"
+
