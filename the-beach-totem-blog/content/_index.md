@@ -3,10 +3,10 @@ dismissible: true
 date: 2025-12-31
 title: "Home"
 author:
-  name: "Hugo Narrow"
-  title: "A Clean and Minimal Hugo Theme"
-  description: "Focused on content and user experience."
-  avatar: "/images/avatar.svg"
+  name: "The Beach Totem"
+  title: "Just a Ridiculous Bunch Of Nerds "
+  description: "Everything from Software Engineering to baking bread."
+  avatar: "/images/totem.svg"
   social:
     - name: "GitHub"
       url: "https://github.com/tom2almighty/hugo-narrow"

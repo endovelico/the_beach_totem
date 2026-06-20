@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container authors-cards">
+    {{ range .Site.Params.authors }}
+      <div class="author-card-horizontal">
+        <div class="author-avatar-wrapper">
+          <img src="{{ .avatar }}" alt="{{ .name }}" class="author-avatar-horizontal">
+        </div>
+        <div class="author-info">
+          <h2>{{ .name }}</h2>
+          <p>{{ .bio }}</p>
+        </div>
+      </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+

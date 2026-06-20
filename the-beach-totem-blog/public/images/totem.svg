@@ -1,0 +1,41 @@
+<svg viewBox="0 0 200 200" width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Deep circular background with subtle wood-grain vibe -->
+    <circle cx="100" cy="100" r="99" fill="#0a1621"/>
+    <circle cx="100" cy="100" r="96" fill="none" stroke="#1c3145" stroke-width="8" opacity="0.6"/>
+
+    <!-- Main totem – stretched vertically for classic pole shape -->
+    <g transform="translate(100,100) scale(0.78) translate(0,8)">
+        <!-- Bottom: Raven – wide body, large curved beak -->
+        <ellipse cx="0" cy="68" rx="58" ry="42" fill="#13294b"/>
+        <path d="M-50 45 Q-10 95 50 45 Q60 30 50 15 L-50 15 Q-60 30 -50 45" fill="#1c3145"/>
+        <path d="M-42 38 Q0 78 42 38" fill="#0a1621"/>
+        <circle cx="-20" cy="52" r="13" fill="white"/>
+        <circle cx="20" cy="52" r="13" fill="white"/>
+        <circle cx="-20" cy="52" r="6" fill="#0a1621"/>
+        <circle cx="20" cy="52" r="6" fill="#0a1621"/>
+        <path d="M-35 75 Q0 90 35 75" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+
+        <!-- Middle: Bear – massive head, paws holding the section below -->
+        <rect x="-54" y="-18" width="108" height="82" rx="10" fill="#c1121f"/>
+        <circle cx="0" cy="8" r="44" fill="#c1121f"/>
+        <circle cx="-22" cy="-4" r="16" fill="#0a1621"/>
+        <circle cx="22" cy="-4" r="16" fill="#0a1621"/>
+        <circle cx="-22" cy="-4" r="7" fill="white"/>
+        <circle cx="22" cy="-4" r="7" fill="white"/>
+        <path d="M-38 32 Q0 54 38 32" fill="none" stroke="white" stroke-width="12" stroke-linecap="round"/>
+        <!-- Paws gripping lower section -->
+        <rect x="-36" y="48" width="28" height="20" rx="6" fill="#0a1621"/>
+        <rect x="8" y="48" width="28" height="20" rx="6" fill="#0a1621"/>
+
+        <!-- Top: Eagle – outstretched wings, sharp hooked beak -->
+        <path d="M-72 -88 Q0 -138 72 -88 L82 -50 L-82 -50 Z" fill="#c1121f"/>
+        <path d="M-58 -102 Q0 -138 58 -102" fill="none" stroke="#0a1621" stroke-width="16" stroke-linecap="round"/>
+        <path d="M-18 -68 L0 -48 L18 -68" fill="#e85d04"/> <!-- beak -->
+        <circle cx="0" cy="-78" r="18" fill="white"/>
+        <circle cx="0" cy="-78" r="9" fill="#c1121f"/>
+    </g>
+
+    <!-- Traditional totem border rings -->
+    <circle cx="100" cy="100" r="74" fill="none" stroke="#c1121f" stroke-width="5" opacity="0.5"/>
+    <circle cx="100" cy="100" r="86" fill="none" stroke="#778da9" stroke-width="3" opacity="0.35"/>
+</svg>

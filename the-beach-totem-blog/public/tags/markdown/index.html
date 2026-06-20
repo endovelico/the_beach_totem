@@ -11,9 +11,9 @@
 
 <title>Markdown | Hugo Narrow</title>
 
-<meta name="description" content="A modern, clean, and minimal Hugo theme built with Tailwind CSS 4.0. Support custom themes, dark mode, and responsive design." />
-<meta name="keywords" content="Hugo, Blog, Theme, Technology, Programming" />
-<meta name="author" content="Hugo Narrow" />
+<meta name="description" content="An assortment of geekery, we try to outdo each other." />
+<meta name="keywords" content="Totem, Blog, Theme, Technology, Programming" />
+<meta name="author" content="The Beach Totem" />
 <meta name="language" content="en-US" />
 
 <meta name="robots" content="index, follow" />
@@ -29,7 +29,7 @@
 <meta property="og:url" content="http://localhost:1313/tags/markdown/">
   <meta property="og:site_name" content="Hugo Narrow">
   <meta property="og:title" content="Markdown">
-  <meta property="og:description" content="A modern, clean, and minimal Hugo theme built with Tailwind CSS 4.0. Support custom themes, dark mode, and responsive design.">
+  <meta property="og:description" content="An assortment of geekery, we try to outdo each other.">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
     <meta property="og:image" content="http://localhost:1313/images/og-default.avif">
@@ -38,11 +38,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="http://localhost:1313/images/og-default.avif">
   <meta name="twitter:title" content="Markdown">
-  <meta name="twitter:description" content="A modern, clean, and minimal Hugo theme built with Tailwind CSS 4.0. Support custom themes, dark mode, and responsive design.">
+  <meta name="twitter:description" content="An assortment of geekery, we try to outdo each other.">
 
 
   <meta itemprop="name" content="Markdown">
-  <meta itemprop="description" content="A modern, clean, and minimal Hugo theme built with Tailwind CSS 4.0. Support custom themes, dark mode, and responsive design.">
+  <meta itemprop="description" content="An assortment of geekery, we try to outdo each other.">
   <meta itemprop="datePublished" content="2025-06-01T10:00:00+08:00">
   <meta itemprop="dateModified" content="2025-06-01T10:00:00+08:00">
   <meta itemprop="image" content="http://localhost:1313/images/og-default.avif">
@@ -57,6 +57,7 @@
 
 
 
+<link rel="stylesheet" href="/css/custom.css">
 
 
 <script>
@@ -217,6 +218,7 @@
 
 
       <script src="/js/dock.js" defer></script>
+
 
 
 
@@ -415,6 +417,36 @@
             
             
             <a
+              href="/authors/"
+              class="nav-link 
+                text-muted-foreground hover:text-primary hover:bg-primary/10
+               focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none">
+              
+                
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Authors">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+  </svg>
+  
+              
+              <span
+                >
+                  Authors
+                </span
+              >
+            </a>
+          
+            
+            
+            
+              
+                
+              
+            
+            
+            <a
               href="/posts/"
               class="nav-link 
                 text-muted-foreground hover:text-primary hover:bg-primary/10
@@ -479,32 +511,6 @@
               <span
                 >
                   Categories
-                </span
-              >
-            </a>
-          
-            
-            
-            
-              
-                
-              
-            
-            
-            <a
-              href="/tags/"
-              class="nav-link 
-                text-muted-foreground hover:text-primary hover:bg-primary/10
-               focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none">
-              
-                <svg class="h-5 w-5" aria-label="nav.tags" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
-</svg>
-
-              
-              <span
-                >
-                  Tags
                 </span
               >
             </a>
@@ -660,6 +666,38 @@
         
         
         <a
+          href="/authors/"
+          class="nav-link 
+            text-muted-foreground hover:text-primary hover:bg-primary/10
+           focus:ring-primary/20 relative flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-all duration-200 ease-out hover:translate-x-1 focus:ring-2 focus:outline-none"
+          role="menuitem"
+          >
+          
+            
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Authors">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+  </svg>
+  
+          
+          <span
+            >
+              Authors
+            </span
+          >
+        </a>
+      
+        
+        
+        
+          
+            
+          
+        
+        
+        <a
           href="/posts/"
           class="nav-link 
             text-muted-foreground hover:text-primary hover:bg-primary/10
@@ -730,34 +768,6 @@
           <span
             >
               Categories
-            </span
-          >
-        </a>
-      
-        
-        
-        
-          
-            
-          
-        
-        
-        <a
-          href="/tags/"
-          class="nav-link 
-            text-muted-foreground hover:text-primary hover:bg-primary/10
-           focus:ring-primary/20 relative flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-all duration-200 ease-out hover:translate-x-1 focus:ring-2 focus:outline-none"
-          role="menuitem"
-          >
-          
-            <svg class="h-5 w-5" aria-label="nav.tags" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
-</svg>
-
-          
-          <span
-            >
-              Tags
             </span
           >
         </a>

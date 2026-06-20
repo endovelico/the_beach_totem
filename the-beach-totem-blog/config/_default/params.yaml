@@ -1,9 +1,9 @@
 # Basic site info with SEO
-description: "A modern, clean, and minimal Hugo theme built with Tailwind CSS 4.0. Support custom themes, dark mode, and responsive design."
-keywords: ["Hugo", "Blog", "Theme", "Technology", "Programming"]
-defaultAuthor: "Hugo Narrow"
+description: "An assortment of geekery, we try to outdo each other."
+keywords: ["Totem", "Blog", "Theme", "Technology", "Programming"]
+defaultAuthor: "The Beach Totem"
 language: "en-US"
-shortName: "Hugo Narrow"  # PWA
+shortName: "Totem"  # PWA
 images:
   - "/images/og-default.avif"
 
@@ -12,21 +12,26 @@ favicon:
   svg: "/favicon.svg"  # SVG format favicon (recommended)
 
 # Author info
-author:
-  name: "Hugo Narrow"
-  title: "A Clean and Minimal Hugo Theme"
-  description: "Focused on content and user experience."
-  avatar: "/images/avatar.svg"
-  social:
-    - name: "GitHub"
-      url: "https://github.com/username"
-      icon: "github"
-    - name: "Twitter"
-      url: "https://twitter.com/username"
-      icon: "twitter"
-    - name: "Email"
-      url: "mailto:hello@example.com"
-      icon: "email"
+authors:
+  - name: "Flávio Sousa"
+    avatar: "/images/avatar.svg"
+    bio: "Software Engineering, Whisky & BJJ"
+  - name: "Rogerio Pires"
+    avatar: "/images/avatar.svg"
+    bio: "History, Literature & Chess."
+  - name: "Nelson Bicho"
+    avatar: "/images/avatar.svg"
+    bio: "Survivalism, Fitness & Boardgames"
+  - name: "Marcio Sousa"
+    bio: "Politics, Travel & QA Engineering"
+    avatar: "/images/avatar.svg"
+  - name: "Daniel Bicho"
+    bio: "Surfing, NFL & Baking"
+    avatar: "/images/avatar.svg"
+  - name: "Miguel Palmeiro"
+    bio: "Anime, Gaming & Cats"
+    avatar: "/images/avatar.svg"
+
 
 # Header configuration (modularized)
 header:

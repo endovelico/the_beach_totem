@@ -1,0 +1,77 @@
+/* Authors container */
+.authors-cards {
+  display: flex;
+  flex-direction: column; /* stack cards vertically */
+  gap: 1.5rem;
+  width: 100%;
+}
+
+
+
+.author-card-horizontal {
+  position: relative; /* needed for pseudo-element */
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  padding: 1rem !important;
+  border-radius: 12px !important;
+  background-color: #1e1e1e !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+  gap: 1rem !important;
+  width: 100%;
+  overflow: hidden; /* so corner doesn’t overflow card */
+}
+
+/* Page corner effect */
+.author-card-horizontal::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30px;  /* size of the folded corner */
+  height: 30px;
+  background: linear-gradient(135deg, #b8b8b8 50%, transparent 50%);
+  border-bottom-right-radius: 12px; /* match card radius */
+  box-shadow: 0 0 2px rgba(0,0,0,0.2); /* optional subtle shadow */
+  pointer-events: none; /* doesn’t interfere with clicks */
+}
+
+
+
+/* Avatar */
+.author-avatar-horizontal {
+  width: 100px !important;
+  height: 100px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  flex-shrink: 0 !important;
+}
+
+/* Text */
+.author-info {
+  flex: 1 !important;
+}
+
+.author-info h2 {
+  margin: 0 0 0.5rem 0 !important;
+  font-size: 1.2rem !important;
+}
+
+.author-info p {
+  margin: 0 !important;
+  font-size: 0.95rem !important;
+  color: #555 !important;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 768px) {
+  .author-card-horizontal {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  .author-avatar-horizontal {
+    margin-bottom: 0.5rem !important;
+  }
+}
+
